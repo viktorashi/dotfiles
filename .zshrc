@@ -255,6 +255,8 @@ export NVM_DIR="$HOME/.nvm"
 
 eval "$(codex completion zsh)"
 eval "$(batman --export-env)"
+eval "$(mise activate zsh)"
+
 
 # Added by Antigravity
 export PATH="/Users/viktorashi/.antigravity/antigravity/bin:$PATH"

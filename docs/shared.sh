@@ -45,7 +45,7 @@ alias scb='source ~/.bashrc'
 alias scz='source ~/.zshrc'
 alias sour='source'
 alias sv='source .venv/bin/activate'
-alias rg='rg -a "ADMIN_PASSWORD" --no-ignore --hidden'
+alias rg='rg -a --no-ignore --hidden'
 alias gr=g
 
 function tree {
