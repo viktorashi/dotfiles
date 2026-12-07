@@ -3,9 +3,27 @@
 
 #Requires AutoHotkey v2.0
 
-; --- Google Chrome, Opera GX ---
-#HotIf WinActive("ahk_exe chrome.exe") || WinActive("ahk_exe opera.exe") || WinActive("ahk_exe msedge.exe") || WinActive("ahk_exe ms-teams.exe") || WinActive("ahk_exe Code.exe") || WinActive("ahk_exe notepad.exe") || WinActive("ahk_exe firefox.exe") || WinActive("ahk_exe explorer.exe") 
-!1::Send "^1"
+IsSharedApp() {
+    return WinActive("ahk_exe chrome.exe") 
+        || WinActive("ahk_exe opera.exe") 
+        || WinActive("ahk_exe msedge.exe") 
+        || WinActive("ahk_exe ms-teams.exe") 
+        || WinActive("ahk_exe Code.exe") 
+        || WinActive("ahk_exe notepad.exe") 
+        || WinActive("ahk_exe firefox.exe") 
+        || WinActive("ahk_exe explorer.exe")
+}
+
+IsCopyPasteApp() {
+    return IsSharedApp() || WinActive("ahk_exe Obsidian.exe")
+}
+
+IsTabNumberingApp() {
+    return  WinActive("ahk_exe WindowsTerminal.exe")
+  }
+
+#HotIf IsSharedApp()
+!1::Send "^1" 
 !2::Send "^2"
 !3::Send "^3"
 !4::Send "^4"
@@ -24,8 +42,12 @@
 !f::Send "^f"
 !Backspace::Send "+{Home}{Del}"
 
-; --- Windows Terminal ---
-#HotIf WinActive("ahk_exe WindowsTerminal.exe")
+
+#HotIf IsCopyPasteApp()
+!c::Send "^c"
+!v::Send "^v"
+
+#HotIf  IsTabNumberingApp()
 !1::Send "^!1"
 !2::Send "^!2"
 !3::Send "^!3"
