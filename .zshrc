@@ -282,3 +282,6 @@ esac
 # pnpm end
 
 export PATH="/Users/viktorashi/go/bin:$PATH"
+# >>> mise:activate >>> managed by mise — do not edit between markers
+eval "$(mise activate zsh)"
+# <<< mise:activate <<<

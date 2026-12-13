@@ -9,3 +9,6 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 export PATH="$PATH:/Users/viktorashi/.local/bin"
 
 
+# >>> mise:activate >>> managed by mise — do not edit between markers
+eval "$(mise activate zsh --shims)"
+# <<< mise:activate <<<
