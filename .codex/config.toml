@@ -1,5 +1,5 @@
 fast_default_opt_out = true
-model = "gpt-5.4-mini"
+model = "gpt-6-luna"
 model_reasoning_effort = "medium"
 personality = "pragmatic"
 # web_search = "cached"  # default; serves results from the web search cache
@@ -63,6 +63,15 @@ trust_level = "trusted"
 [projects."/Users/viktorashi/Documents/Codex/2026-06-22/pro-fm-subagent-1"]
 trust_level = "trusted"
 
+[projects."/Users/viktorashi/nerdin/faculta-projects"]
+trust_level = "trusted"
+
+[projects."/Users/viktorashi/Documents/chamber"]
+trust_level = "trusted"
+
+[projects."/Users/viktorashi/nerdin/chestiune-randem"]
+trust_level = "trusted"
+
 [notice]
 hide_full_access_warning = true
 hide_rate_limit_model_nudge = true
@@ -72,13 +81,15 @@ hide_rate_limit_model_nudge = true
 "gpt-5.4" = "gpt-5.5"
 "gpt-5.4-mini" = "gpt-5.6-luna"
 
+[tui]
+screen_reader_detection_done = true
+agents_overview_grouping = "status"
+
 [tui.model_availability_nux]
 "gpt-5.5" = 4
+"gpt-5.6-sol" = 1
 
 [plugins."github@openai-curated"]
-enabled = true
-
-[plugins."browser@openai-bundled"]
 enabled = true
 
 [plugins."documents@openai-primary-runtime"]
@@ -108,19 +119,31 @@ enabled = true
 [plugins."codex-security@openai-curated"]
 enabled = true
 
+[plugins."visualize@openai-bundled"]
+enabled = true
+
+[plugins."browser@openai-bundled"]
+enabled = true
+
+[plugins."codex-app-tools@openai-bundled"]
+enabled = true
+
+[plugins."sites@openai-bundled"]
+enabled = true
+
 [marketplaces.openai-bundled]
-last_updated = "2026-06-27T10:57:38Z"
+last_updated = "2026-09-02T16:40:43Z"
 source_type = "local"
 source = "/Users/viktorashi/.codex/.tmp/bundled-marketplaces/openai-bundled"
 
 [marketplaces.openai-primary-runtime]
-last_updated = "2026-07-01T19:26:00Z"
+last_updated = "2026-09-02T16:42:03Z"
 source_type = "local"
 source = "/Users/viktorashi/.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime"
 
 [marketplaces.ponytail]
-last_updated = "2026-07-24T11:52:16Z"
-last_revision = "16f29800fd2681bdf24f3eb4ccffe38be3baec6b"
+last_updated = "2026-12-02T23:28:39Z"
+last_revision = "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10"
 source_type = "git"
 source = "https://github.com/DietrichGebert/ponytail.git"
 
@@ -131,22 +154,30 @@ prevent_idle_sleep = true
 
 [mcp_servers.node_repl]
 args = []
-command = "/Applications/Codex.app/Contents/Resources/cua_node/bin/node_repl"
+command = "/Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node_repl"
 startup_timeout_sec = 120
 
 [mcp_servers.node_repl.env]
 NODE_REPL_NATIVE_PIPE_CONNECT_TIMEOUT_MS = "1000"
-NODE_REPL_NODE_MODULE_DIRS = "/Applications/Codex.app/Contents/Resources/cua_node/lib/node_modules"
-NODE_REPL_NODE_PATH = "/Applications/Codex.app/Contents/Resources/cua_node/bin/node"
-NODE_REPL_TRUSTED_CODE_PATHS = "/Users/viktorashi/.codex"
+NODE_REPL_NODE_MODULE_DIRS = "/Applications/ChatGPT.app/Contents/Resources/cua_node/lib/node_modules"
+NODE_REPL_NODE_PATH = "/Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node"
+NODE_REPL_TRUSTED_CODE_PATHS = "/Users/viktorashi/.codex:/Applications/ChatGPT.app/Contents/Resources/cua_node/lib/node_modules"
 CODEX_HOME = "/Users/viktorashi/.codex"
-NODE_REPL_TRUSTED_BROWSER_CLIENT_SHA256S = "59e7bb81812ddd5f102e1d580335166e552c91686b5726218a985b59b4f89ca1"
 BROWSER_USE_AVAILABLE_BACKENDS = "chrome,iab"
 NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER = "Control the in-app browser in conjunction with the Browser Plugin."
 NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME = "Control the Chrome browser in conjunction with the Chrome Plugin. Prefer this method of controlling Chrome over alternatives (such as Computer Use) unless the user explicitly mentions an alternative."
+NODE_REPL_INSTRUCTIONS_USE_CASE_COMPUTER_USE = "Control desktop apps on macOS through Computer Use."
 BROWSER_USE_CODEX_APP_BUILD_FLAVOR = "prod"
-BROWSER_USE_CODEX_APP_VERSION = "26.623.42026"
-CODEX_CLI_PATH = "/Applications/Codex.app/Contents/Resources/codex"
+BROWSER_USE_CODEX_APP_VERSION = "26.814.41407"
+NODE_REPL_TRUSTED_SERVICES = '{"browser":"/Users/viktorashi/.codex/plugins/cache/openai-bundled/browser/26.814.41407/scripts/browser-service.mjs","sky":"@oai/sky/service"}'
+SKY_CUA_SERVICE_PATH = "/Users/viktorashi/.codex/computer-use/Codex Computer Use.app"
+CODEX_CLI_PATH = "/Applications/ChatGPT.app/Contents/Resources/codex"
+
+[mcp_servers.computer-use]
+command = "./Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient"
+args = ["mcp"]
+cwd = "."
+enabled = false
 
 [desktop]
 conversationDetailMode = "STEPS_COMMANDS"
@@ -162,6 +193,9 @@ keepRemoteControlAwakeWhilePluggedIn = true
 git-show-sidebar-pr-icons = true
 git-create-pull-request-as-draft = false
 localeOverride = "en-US"
+appearanceTheme = "system"
+usePointerCursors = true
+appearanceDiffMarkerStyle = "color"
 
 [memories]
 generate_memories = true
