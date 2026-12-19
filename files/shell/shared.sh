@@ -89,6 +89,10 @@ alias sv='source .venv/bin/activate'
 alias gr='rg -P'
 alias rg='rg -P'
 alias grep='rg -P'
+alias ruplacer='ruplacer --preserve-case'
+alias ruplace=ruplacer
+alias replace=ruplacer
+
 #cuz who cares about those
 alias tree='tree --gitignore'
 #ai numa grija dupa n-o sa-ti mai mearga ghostcript daca ai nevoie de el, da nu afecteaza ce chestii foloesti TeX si asa, nu cred

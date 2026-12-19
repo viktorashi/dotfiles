@@ -63,6 +63,7 @@ export GPG_TTY=$(tty 2>/dev/null || true)
 export PASTEL_COLOR_MODE=24bit
 export OPENCODE_EXPERIMENTAL_LSP_TOOL=true
 export OPENCODE_ENABLE_EXA=1
+export GIT_PAGER=delta
 
 # ==========================================================================
 # Everything that is true of THIS machine only. Deployed by dotter from     |
