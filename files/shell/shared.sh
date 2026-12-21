@@ -246,7 +246,7 @@ alias ic='fzf -m --preview="bat --color=always {}" --bind "enter:become(code {+}
 alias ib='fzf -m --preview="bat --color=always {}" --bind "enter:become(bat {+})"'
 
 alias nv='nvim'
-alias opencode="opencode --continue"
+alias opencode="opencode"
 alias oc='opencode'
 alias codex='codex --yolo'
 alias agy='agy --dangerously-skip-permissions'
