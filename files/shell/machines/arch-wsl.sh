@@ -2,7 +2,8 @@
 # arch-wsl / leanoox — WSL2 under Windows, work laptop.
 
 # Windows tools reachable from inside WSL (appendWindowsPath is OFF in wsl.conf,
-# so we whitelist only the handful of .exe's we actually call from Linux).
+# so we whitelist only the directories containing Windows tools we use).
+export PATH="$PATH:/mnt/c/WINDOWS/System32" # xdg-open uses rundll32.exe
 export PATH="$PATH:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0"
 export PATH="$PATH:/mnt/c/WINDOWS"
 export PATH="$PATH:/mnt/c/Users/istan/scoop/apps/vscode/current/bin"
