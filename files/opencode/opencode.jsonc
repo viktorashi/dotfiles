@@ -80,11 +80,11 @@
       },
     },
   },
-  // WORKAROUND: use our V2-compatible fork until upstream support lands.
-  // Revert to the upstream package once its V2 display restoration is available.
+  // Use the V2-compatible VibeGuard fork via OpenCode's normal Git plugin loader.
+  // Pinned to the tested consolidated fork commit; update after its stacked PRs land.
   // Cited-search/show-tools expose only V1; the PTY V2 subpath does not resolve here.
   "plugins": [
-    "git+https://github.com/viktorashi/opencode-vibeguard.git#main",
+    "github:viktorashi/opencode-vibeguard#904a51047fc23ea4003b7e733e8bc5c5fad9ad3c",
     "@prevalentware/opencode-goal-plugin",
     "git+https://github.com/anomalyco/opencode-plugin-lane.git",
     "file:{env:HOME}/.config/opencode/plugins/opencode-copilot-fusion-0.2.3.tgz"
