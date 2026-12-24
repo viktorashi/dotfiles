@@ -80,12 +80,11 @@
       },
     },
   },
-  // VibeGuard from our fork until upstream merges V2 support (#11) and the placeholder-leak fix (#13);
-  // then back to the npm package.
-  // Cited-search and show-tools still expose only the V1 API; the PTY V2 subpath
-  // fails to resolve in this CLI and is left disabled until its loader path works.
+  // WORKAROUND: use our V2-compatible fork until upstream support lands.
+  // Revert to the upstream package once its V2 display restoration is available.
+  // Cited-search/show-tools expose only V1; the PTY V2 subpath does not resolve here.
   "plugins": [
-    "git+https://github.com/viktorashi/opencode-vibeguard.git#fix/unrestored-placeholders",
+    "git+https://github.com/viktorashi/opencode-vibeguard.git#main",
     "@prevalentware/opencode-goal-plugin",
     "git+https://github.com/anomalyco/opencode-plugin-lane.git",
     "file:{env:HOME}/.config/opencode/plugins/opencode-copilot-fusion-0.2.3.tgz"
