@@ -29,12 +29,12 @@ if [ "$actual" != "$revision" ]; then
 	exit 1
 fi
 
-mise install bun@1.4.2
+mise install bun@1.4.2 node@26.15.0
 (
 	cd "$scratch/source"
-	mise exec bun@1.4.2 -- bun install --frozen-lockfile
+	mise exec bun@1.4.2 node@26.15.0 -- bun install --frozen-lockfile
 	OPENCODE_CHANNEL=latest OPENCODE_VERSION=2.0.32+vibeguard.1 \
-		mise exec bun@1.4.2 -- bun run --cwd packages/cli build --single --skip-install --outdir="$scratch/build"
+		mise exec bun@1.4.2 node@26.15.0 -- bun run --cwd packages/cli build --single --skip-install --outdir="$scratch/build"
 )
 set -- "$scratch"/build/cli-*/bin/opencode
 if [ "$#" -ne 1 ] || [ ! -f "$1" ]; then
