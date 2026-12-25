@@ -6,9 +6,9 @@ pnpm = "12"
 uv = "latest"
 bun = "latest"
 go = "latest"
-# WORKAROUND: locally built fork until V2 display hooks land upstream.
-# Rebuild with files/mise/build-opencode-fork.sh; restore npm version 2.0.32 to revert.
-"npm:@opencode/cli" = { path = "~/.local/share/opencode-fork/2.0.32-vg2" }
+# Source: https://github.com/viktorashi/opencode (v2).
+# Built with OpenCode's CLI build and installed with its ./install --binary command.
+"npm:@opencode/cli" = { path = "~/.opencode" }
 "npm:typescript" = "latest"
 "npm:@types/bun" = "latest"
 
