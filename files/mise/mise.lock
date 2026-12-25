@@ -3264,9 +3264,9 @@ checksum = "sha256:fa0711dd513fa1386bbad3962a292cb813461cb57dedf07d6eb7efe76dffe
 url = "https://registry.npmjs.org/npm/-/npm-12.2.3.tgz"
 
 [[tools."npm:@opencode/cli"]]
-version = "path:~/.local/share/opencode-fork/2.0.32-vg1"
+version = "path:~/.local/share/opencode-fork/2.0.32-vg2"
 backend = "npm:@opencode/cli"
-specifiers = ["path:~/.local/share/opencode-fork/2.0.32-vg1"]
+specifiers = ["path:~/.local/share/opencode-fork/2.0.32-vg2"]
 
 [[tools."npm:@types/bun"]]
 version = "1.4.5"

@@ -3,9 +3,9 @@
 # Revert by selecting the official npm:@opencode/cli version in config.toml.
 set -eu
 
-version=2.0.32-vg1
-ref=fix/vibeguard-markdown-hook-2032
-revision=7fa120dca2
+version=2.0.32-vg2
+# Pinned commit from the fork's v2 mainline; update deliberately after testing.
+revision=cda5b9dcad4c6d786d55948371fa5348236f5ff1
 target="$HOME/.local/share/opencode-fork/$version"
 
 if [ -x "$target/bin/opencode" ] && [ -x "$target/bin/opencode2" ]; then
@@ -22,10 +22,12 @@ scratch=$(mktemp -d "$scratch_base/opencode-fork.XXXXXXXX")
 stage=$(mktemp -d "$(dirname "$target")/.${version}.XXXXXXXX")
 trap 'rm -rf "$scratch" "$stage"' EXIT HUP INT TERM
 
-git clone --depth 1 --branch "$ref" https://github.com/viktorashi/opencode.git "$scratch/source"
-actual=$(git -C "$scratch/source" rev-parse --short=10 HEAD)
+git init -q "$scratch/source"
+git -C "$scratch/source" fetch --depth 1 https://github.com/viktorashi/opencode.git "$revision"
+git -C "$scratch/source" checkout --detach FETCH_HEAD
+actual=$(git -C "$scratch/source" rev-parse HEAD)
 if [ "$actual" != "$revision" ]; then
-	echo "Fork branch changed (expected $revision, got $actual); review and update this pin." >&2
+	echo "Unexpected fork revision (expected $revision, got $actual)." >&2
 	exit 1
 fi
 
@@ -33,7 +35,7 @@ mise install bun@1.4.2 node@26.15.0
 (
 	cd "$scratch/source"
 	mise exec bun@1.4.2 node@26.15.0 -- bun install --frozen-lockfile
-	OPENCODE_CHANNEL=latest OPENCODE_VERSION=2.0.32+vibeguard.1 \
+	OPENCODE_CHANNEL=latest OPENCODE_VERSION=2.0.32+vibeguard.2 \
 		mise exec bun@1.4.2 node@26.15.0 -- bun run --cwd packages/cli build --single --skip-install --outdir="$scratch/build"
 )
 set -- "$scratch"/build/cli-*/bin/opencode
