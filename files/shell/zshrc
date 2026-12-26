@@ -92,6 +92,7 @@ test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell
 export EDITOR="nvim"
 
 . "$HOME/.cargo/env"
+. "$HOME/.dotfiles/files/esp/export-esp.sh"
 # ask code where its shell integration lives instead of hardcoding a build hash
 [[ "$TERM_PROGRAM" == "vscode" ]] && command -v code >/dev/null 2>&1 &&
   . "$(code --locate-shell-integration-path zsh)"
