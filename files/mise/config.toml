@@ -6,8 +6,8 @@ pnpm = "12"
 uv = "latest"
 bun = "latest"
 go = "latest"
-# Source: https://github.com/viktorashi/opencode/tree/dev (a552acd297).
-# Built with OpenCode's CLI build and installed with its ./install --binary command.
+# Source: https://github.com/viktorashi/opencode/tree/dev (e12f899dd0).
+# Built with OpenCode's full-Web-UI CLI build and installed atomically.
 "npm:@opencode/cli" = { path = "~/.opencode" }
 "npm:typescript" = "latest"
 "npm:@types/bun" = "latest"
