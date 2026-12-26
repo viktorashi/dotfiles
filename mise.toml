@@ -21,3 +21,11 @@ run = "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/fix-bluet
 [tasks.clear-gpg]
 description = "Curata lock-urile gpg, restarteaza gpg-agent si cere din nou passphrase-ul"
 run = "scripts/clear-gpg.sh"
+
+[tasks.storage-status]
+description = "Show configured and actual arch-wsl virtual disk sizes"
+run = "python3 scripts/wsl-storage.py status"
+
+[tasks.storage-grow-xfs]
+description = "Grow the mounted arch-wsl XFS image to its configured size"
+run = "python3 scripts/wsl-storage.py grow-xfs"

@@ -1,0 +1,13 @@
+{
+  "machine": "NB525004",
+  "wsl": {
+    "distribution": "archlinux",
+    "windows_drive": "C",
+    "virtual_size_gib": 1024
+  },
+  "fast_cow": {
+    "image": "/var/lib/fast-cow.img",
+    "mountpoint": "/mnt/fast-cow",
+    "virtual_size_gib": 200
+  }
+}
