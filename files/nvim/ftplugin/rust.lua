@@ -32,7 +32,7 @@ then
 end
 
 local patched = vim.fn.expand(
-  "~/.local/share/rust-analyzer-host-cfg/rust-analyzer"
+  "~/.local/share/rust-analyzer-host-cfg/bin/rust-analyzer"
 )
 if vim.fn.executable(patched) == 1 then
   vim.lsp.config(
