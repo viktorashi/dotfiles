@@ -42,7 +42,7 @@ biome = "latest"
 prek = "latest"
 
 # Keep rustup's Cargo bin directory after standalone Mise tools on PATH.
-rust = { version = "latest", profile = "default", components = [
+rust = { version = "stable", profile = "default", components = [
   "rust-analyzer",
 ] }
 clang = "latest"
