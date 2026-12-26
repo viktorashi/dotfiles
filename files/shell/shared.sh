@@ -213,6 +213,7 @@ alias t='tmux'
 #FRFRFF fr for reals
 alias fr='clear && flask --app . --debug run' # dupa pui --app <numele la ce package ii zice la aplicatie> run
 #muult prea des dau acum frfr
+alias cchk='clear && cargo check'
 alias cr='clear && cargo run'
 alias ct='clear && cargo test'
 alias cb='clear && cargo build'
