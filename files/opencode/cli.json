@@ -7,9 +7,10 @@
   "diffs": {
     "wrap": "word",
     "single": true,
-    "fullscreen": false,
+    "fullscreen": true,
     "tree": true,
-    "view": "unified"
+    "view": "unified",
+    "source" : "turn"
   },
   "attention": {
     "notifications": true,
@@ -19,8 +20,9 @@
   "keybinds": {
     "prompt.editor": "ctrl+g",
     "session.first": "home,alt+home",
-    "session.move": "ctrl+shift+m"
-
+    "session.move": "ctrl+shift+m",
+    "diff.open": "<leader>d",
+    "diff.close": "escape,q,<leader>d"
   },
   "session": {
     "sidebar": "hide",
