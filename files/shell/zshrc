@@ -121,7 +121,7 @@ export SSH_AUTH_SOCK="${SSH_AUTH_SOCK:-$(gpgconf --list-dirs agent-ssh-socket 2>
 export GPG_TTY="$(tty 2>/dev/null || true)"
 [ -n "$GPG_TTY" ] && gpg-connect-agent updatestartuptty /bye >/dev/null 2>&1
 
-fpath=(~/.zsh/completions $fpath)
+fpath=(~/.zsh/completions ~/.local/share/zsh/site-functions $fpath)
 autoload -Uz compinit
 # Use the cached completion dump unless it's older than 24 hours.
 # compinit -C is zsh's built-in mechanism: it skips the full fpath scan and
