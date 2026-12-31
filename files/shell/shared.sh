@@ -7,7 +7,6 @@ if [ -d "/mnt/fast-cow" ]; then
 	export XDG_CACHE_HOME="/mnt/fast-cow/cache"
 	export UV_CACHE_DIR="/mnt/fast-cow/cache/uv"
 	export PIP_CACHE_DIR="/mnt/fast-cow/cache/pip"
-	export SCCACHE_DIR="/mnt/fast-cow/cache/sccache"
 	export PNPM_HOME="/mnt/fast-cow/pnpm"
 	export MISE_DATA_DIR="/mnt/fast-cow/mise"
 	export MISE_CACHE_DIR="/mnt/fast-cow/cache/mise"

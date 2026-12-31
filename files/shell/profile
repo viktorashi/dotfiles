@@ -15,7 +15,6 @@ if [ -d "/mnt/fast-cow" ]; then
   export XDG_CACHE_HOME="/mnt/fast-cow/cache"
   export UV_CACHE_DIR="/mnt/fast-cow/cache/uv"
   export PIP_CACHE_DIR="/mnt/fast-cow/cache/pip"
-  export SCCACHE_DIR="/mnt/fast-cow/cache/sccache"
   export PNPM_HOME="/mnt/fast-cow/pnpm"
   export MISE_DATA_DIR="/mnt/fast-cow/mise"
   export MISE_CACHE_DIR="/mnt/fast-cow/cache/mise"
@@ -53,9 +52,6 @@ case " ${BUN_OPTIONS:-} " in
   *" --bun "*) ;;
   *) export BUN_OPTIONS="${BUN_OPTIONS:+$BUN_OPTIONS }--bun" ;;
 esac
-
-# rust
-[ -x "${CARGO_HOME:-$HOME/.cargo}/bin/sccache" ] && export RUSTC_WRAPPER="${CARGO_HOME:-$HOME/.cargo}/bin/sccache"
 
 export SSH_AUTH_SOCK="${SSH_AUTH_SOCK:-$(gpgconf --list-dirs agent-ssh-socket 2>/dev/null)}"
 export GPG_TTY=$(tty 2>/dev/null || true)

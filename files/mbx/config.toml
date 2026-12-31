@@ -1,0 +1,6 @@
+# mbx (mr-boxington), Rust compiler cache: https://mr-boxington.jdx.dev/configuration
+# Both are defaults, spelled out so it is visible: one machine-wide compiler pool
+# shared by all concurrent builds, which stops admitting work under memory pressure.
+[scheduler]
+enabled = true
+pressure = true

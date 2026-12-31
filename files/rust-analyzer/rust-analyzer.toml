@@ -1,0 +1,9 @@
+check = { overrideCommand = [
+  "/home/istan/.local/share/mbx/bin/cargo",
+  "check",
+  "--workspace",
+  "--all-targets",
+  "--target-dir",
+  "target/rust-analyzer",
+  "--message-format=json",
+] }

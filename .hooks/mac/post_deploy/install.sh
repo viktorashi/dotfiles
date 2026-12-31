@@ -17,8 +17,7 @@ rustup component add rust-analyzer
 rustup component add rustfmt
 
 #il folosesti dupa cu cargo install-update -a
-#pt sccache: #nu-i bai, the required ~/.cargo/config.toml shuold already be there, from the config setup
-cargo binstall cargo-update just-lsp prek sccache
+cargo binstall cargo-update just-lsp prek
 
 #install broot with nice compiler options
 cargo install broot --locked --features clipboard

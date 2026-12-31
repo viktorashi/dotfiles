@@ -76,13 +76,13 @@ default_target_type = "symbolic"
 "files/lazygit" = { target = "~/.config/lazygit", type = "symbolic", recurse = false }
 "files/radian" = { target = "~/.config/radian", type = "symbolic", recurse = false }
 "files/rstudio" = { target = "~/.config/rstudio", type = "symbolic", recurse = false }
-"files/cargo/config.toml" = "~/.cargo/config.toml"
 "files/cargo/binstall.toml" = "~/.cargo/binstall.toml"
 "files/cargo/crates.toml" = "~/.cargo/.crates.toml"
 "files/esp/export-esp.sh" = "~/export-esp.sh"
 "files/sqliterc" = "~/.sqliterc"
 "files/mise/config.toml" = "~/.config/mise/config.toml"
 "files/mise/mise.lock" = "~/.config/mise/mise.lock"
+"files/mbx/config.toml" = "~/.config/mbx/config.toml"
 "files/prettyping" = { target = "/usr/bin/prettyping", type = "symbolic", owner = "root" }
 
 # mc is split rather than whole-linked: its two files go to different places, and one of
@@ -118,6 +118,8 @@ default_target_type = "symbolic"
 
 
 [arch.files]
+# Written by `mbx setup`; it holds an absolute Linux path to the mbx cargo shim.
+"files/rust-analyzer/rust-analyzer.toml" = "~/.config/rust-analyzer/rust-analyzer.toml"
 "files/arch/yay/config.json" = "~/.config/yay/config.json"
 "files/arch/makepkg/makepkg.conf" = "~/.makepkg.conf"
 "files/arch/makepkg/gitconfig" = "~/.config/makepkg/gitconfig"

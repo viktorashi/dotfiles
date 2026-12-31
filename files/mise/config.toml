@@ -42,9 +42,10 @@ biome = "latest"
 prek = "latest"
 
 # Keep rustup's Cargo bin directory after standalone Mise tools on PATH.
+# mr_boxington: plain cargo runs through mbx (https://mr-boxington.jdx.dev/setup)
 rust = { version = "stable", profile = "default", components = [
   "rust-analyzer",
-] }
+], mr_boxington = true }
 clang = "latest"
 "conda:clangxx" = "latest"
 "conda:clang-tools" = "latest"
@@ -54,6 +55,7 @@ ccache = "latest"
 pipx = "latest"
 yt-dlp = { version = "latest", rename_exe = "yt-dlp" }
 gallery-dl = "latest"
+mr-boxington = "latest"
 
 [settings]
 lockfile = true
