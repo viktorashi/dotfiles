@@ -1,26 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "grilling": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/productivity/grilling/SKILL.md",
-      "skillFolderHash": "28aceb4c9567b985cb47f7db88cf23c9f33af8b8",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-10-13T15:17:58.228Z",
-      "updatedAt": "2026-10-13T15:17:58.228Z"
-    },
-    "find-skills": {
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
-      "installedAt": "2026-10-13T15:18:36.361Z",
-      "updatedAt": "2026-10-13T15:18:36.361Z"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -30,13 +8,49 @@
     "codex",
     "cursor",
     "droid",
+    "fx",
     "gemini-cli",
     "github-copilot",
+    "goose",
     "kilo",
     "kimi-code-cli",
     "opencode",
     "pi",
     "warp",
-    "zed"
-  ]
+    "zed",
+    "zencoder"
+  ],
+  "lastSelectedScope": "global",
+  "skills": {
+    "find-skills": {
+      "installedAt": "2026-10-13T15:18:36.361Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-10-13T15:18:36.361Z"
+    },
+    "grilling": {
+      "installedAt": "2026-10-13T15:17:58.228Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "28aceb4c9567b985cb47f7db88cf23c9f33af8b8",
+      "skillPath": "skills/productivity/grilling/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-13T15:17:58.228Z"
+    },
+    "mbx": {
+      "commit": "1ec16476473ca4d3b5ce90256843587a94ea9db3",
+      "installedAt": "2026-12-31T01:47:15.186Z",
+      "skillFolderHash": "dd3f722c1c405efae067ada137d4ca91333c295d",
+      "skillPath": "skills/mbx/SKILL.md",
+      "source": "jdx/mr-boxington",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jdx/mr-boxington.git",
+      "updatedAt": "2026-12-31T01:47:15.186Z"
+    }
+  },
+  "version": 3
 }
