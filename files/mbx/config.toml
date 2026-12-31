@@ -1,6 +1,7 @@
 # mbx (mr-boxington), Rust compiler cache: https://mr-boxington.jdx.dev/configuration
-# Both are defaults, spelled out so it is visible: one machine-wide compiler pool
+# enabled and pressure are defaults, spelled out: one machine-wide compiler pool
 # shared by all concurrent builds, which stops admitting work under memory pressure.
+# tests: test binaries take permits from the same pool (`cargo test-esp` is unaffected).
 [scheduler]
 enabled = true
 pressure = true
