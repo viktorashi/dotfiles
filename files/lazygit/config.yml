@@ -27,3 +27,9 @@ keybinding:
     backspaceWord:
       - <alt+backspace>
       - <ctrl+backspace>
+customCommands:
+  - key: C
+    context: "localBranches"
+    description: "Cherry-pick diverged commits from selected branch onto current"
+    command: "git cherry-pick HEAD..{{.SelectedLocalBranch.Name}}"
+    loadingText: "Cherry-picking diverged commits..."
