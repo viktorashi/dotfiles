@@ -4,3 +4,4 @@
 [scheduler]
 enabled = true
 pressure = true
+tests = true
