@@ -124,6 +124,7 @@ default_target_type = "symbolic"
 "files/arch/makepkg/makepkg.conf" = "~/.makepkg.conf"
 "files/arch/makepkg/gitconfig" = "~/.config/makepkg/gitconfig"
 "files/arch/pacman/pacman.conf" = { target = "/etc/pacman.conf", type = "symbolic", owner = "root" }
+"files/arch/udev/51-android.rules" = { target = "/etc/udev/rules.d/51-android.rules", type = "symbolic", owner = "root" }
 
 # ---------------------------------------------------------------- script-only packages
 # A package with no files is legal: `files` is #[serde(default)]. These exist purely so a

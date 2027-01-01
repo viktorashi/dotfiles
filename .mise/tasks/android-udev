@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+#MISE description="Reload udev rules and restart adb so the phone is detected"
+
+adb() {
+  mise x android-sdk@19.0 -- adb "$@"
+}
+
+sudo udevadm control --reload-rules && sudo udevadm trigger
+adb kill-server && adb devices
